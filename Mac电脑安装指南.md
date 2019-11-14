@@ -1,4 +1,4 @@
-* 用Safari浏览器打开此[链接](https://irwo8refg3.execute-api.us-west-2.amazonaws.com/O5uea4ECKzntPYY4?p=mac)(此为测试帐号)，系统会弹出如下提示
+* 用Safari浏览器打开此[链接](https://irwo8refg3.execute-api.us-west-2.amazonaws.com/O5uea4ECKzntPYY4/api/?p=mac)(此为测试帐号)，系统会弹出如下提示
 <img src="https://github.com/Logmian/logmian/blob/master/images/mac_1.png" width="500">
 
 
