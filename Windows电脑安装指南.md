@@ -15,5 +15,5 @@
 
 
 * 第一次连接可能失败，没关系，重新连接即可。连接成功VPN对话框自动消失。
-需要断开连接的时候，再次点击下载的vpn文件图标，打开下面对话框，点击挂断会断开连接
+* 需要断开连接的时候，再次点击下载的vpn文件图标，打开下面对话框，点击挂断会断开连接
 <img src="https://github.com/Logmian/logmian/blob/master/images/win_5.png" width="500">
