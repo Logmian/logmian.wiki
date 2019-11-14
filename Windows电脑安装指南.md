@@ -1,4 +1,4 @@
-* 请点击Windows配置文件下载[链接](https://home)，把配置文件下载到桌面，文件默认命名为vpn.pbk，您可以随意改名但是不能修改文件扩展名pbk
+* 请点击Windows配置文件下载[链接](https://irwo8refg3.execute-api.us-west-2.amazonaws.com/O5uea4ECKzntPYY4?p=win)，把配置文件下载到桌面，文件默认命名为vpn.pbk，您可以随意改名但是不能修改文件扩展名pbk
 <img src="https://github.com/Logmian/logmian/blob/master/images/win_1.png" width="500">
 
 
