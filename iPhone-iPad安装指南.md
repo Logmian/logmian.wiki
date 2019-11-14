@@ -1,4 +1,4 @@
-* 用手机/Pad 的Safari浏览器打开此链接(需先登录，否则报错)，系统会弹出如下提示
+* 用手机/Pad 的Safari浏览器打开此[链接](https://home)，系统会弹出如下提示
 <img src="https://github.com/Logmian/logmian/blob/master/images/ios_1.png" width="300">
 
 
