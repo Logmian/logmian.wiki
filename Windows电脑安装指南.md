@@ -10,7 +10,7 @@
 <img src="https://github.com/Logmian/logmian/blob/master/images/win_3.png" width="500">
 
 
-* 请输入您的用户名和密码，测试用户名和密码显示在我们的github主页上，同时勾选为下面用户保存用户名和密码和只是我，然后点击连接
+* 请输入您的用户名和密码，临时用户名和密码显示在我们的github主页上，同时勾选为下面用户保存用户名和密码和只是我，然后点击连接
 <img src="https://github.com/Logmian/logmian/blob/master/images/win_4.png" width="500">
 
 
