@@ -1,3 +1,6 @@
+# 此页面内容已作废，请通过[项目主页](https://github.com/Logmian/logmian)上的跳转链接访问我们的网站
+
+
 * 用手机/Pad 的Safari浏览器打开此[链接](https://irwo8refg3.execute-api.us-west-2.amazonaws.com/O5uea4ECKzntPYY4/api/?p=ios)，系统会弹出如下提示
 <img src="https://github.com/Logmian/logmian/blob/master/images/ios_1.png" width="300">
 
